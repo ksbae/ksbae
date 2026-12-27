@@ -1,28 +1,28 @@
 # Kyun-Seop Bae · 배균섭
 
-**Clinical pharmacology and pharmacometrics**  
-Asan Medical Center · University of Ulsan · Seoul, Korea
+**Professor of Clinical Pharmacology · MD, PhD**<br>
+Asan Medical Center · University of Ulsan College of Medicine · Seoul, Korea
 
 [Research homepage](https://ksbae.github.io/) · [한글 홈페이지](https://ksbae.github.io/ko.html) · [Citations and R package use](https://ksbae.github.io/citations/en.html) · [인용과 활용 사례](https://ksbae.github.io/citations/)
 
-I study how drug concentrations change over time and develop methods for analyzing clinical trial data. I write R packages so that researchers can reproduce the calculations, inspect the assumptions, and compare results across software.
+I study how drug concentrations and effects vary across patients. I teach pharmacokinetics, population PK/PD modeling and biostatistics, and develop R packages for clinical trial design and analysis.
 
-임상약리학과 계량약리학을 연구하는 배균섭입니다. 약물 농도의 시간에 따른 변화를 분석하고, 임상시험 자료를 해석하는 방법을 연구합니다. 연구자가 계산 과정을 직접 확인하고 여러 소프트웨어의 결과를 비교할 수 있도록 R 패키지를 개발합니다.
+서울아산병원 임상약리학과 배균섭입니다. 환자마다 약물 농도와 약효가 어떻게 달라지는지 연구합니다. 약동학, 집단 약동·약력학 모델링, 의학통계학을 가르치며 임상시험 설계와 자료 분석에 쓰는 R 패키지를 개발합니다.
 
 <!-- book-list -->
 ## Books · 저서와 번역서
 
-[Books and sample code](https://ksbae.github.io/#books) · [도서 소개와 예제 코드](https://ksbae.github.io/ko.html#books) · [ISBN 목록 CSV](https://ksbae.github.io/books/catalog.csv)
+[Editions, bookstores and code](https://ksbae.github.io/#books) · [판본별 서점과 예제 코드](https://ksbae.github.io/ko.html#books) · [ISBN 목록 CSV](https://ksbae.github.io/books/catalog.csv)
 
 | Year | Book · 저서 | Author(s) · 저자 | Editions and code · 판본과 코드 |
 | --- | --- | --- | --- |
-| 2026 | [과학 계산 with R](https://ksbae.github.io/ko.html#book-SciCompR)<br>Scientific Computation with R | 김민규 · 임진아 · 배균섭<br>Minkyu Kim, Jina Lim and Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/200725088) · [Code](https://github.com/AMC-CPT/SciCompR) |
-| 2026 | [임상시험에서의 과학적 추론 with R](https://ksbae.github.io/ko.html#book-CTDA)<br>Scientific Inference in Clinical Trials with R | 배균섭<br>Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/199841295) · [English](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html) · [Code](https://github.com/AMC-CPT/CTDA) |
-| 2026 | [약동학 with R](https://ksbae.github.io/ko.html#book-PKwR)<br>Pharmacokinetics with R | 배균섭<br>Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/199841302) · [English](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) · [Code](https://github.com/AMC-CPT/PKwR) |
-| 2026 | [계량약리학 with NONMEM and R](https://ksbae.github.io/ko.html#book-PMx)<br>Pharmacometrics with NONMEM and R | 배균섭<br>Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/199841288) · [English](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html) · [Code](https://github.com/AMC-CPT/PMx) |
-| 2026 | [R을 이용한 다변량 자료분석](https://ksbae.github.io/ko.html#book-MDA)<br>Multivariate Data Analysis Using R | 박흥선 · 배균섭<br>Heungsun Park and Kyun-Seop Bae | [한국어](https://www.yes24.com/product/goods/195440759) |
-| 2023 | [R을 이용한 데이터 분석](https://ksbae.github.io/ko.html#book-DAwR)<br>Data Analysis with R | 배균섭<br>Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/122851561) |
-| 2023 | [R을 이용한 실험계획과 분산분석](https://ksbae.github.io/ko.html#book-DOE)<br>Design of Experiments and Analysis of Variance Using R | 박흥선 · 배균섭<br>Heungsun Park and Kyun-Seop Bae | [한국어](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=320154654) |
+| 2026 | [과학 계산 with R](https://ksbae.github.io/ko.html#book-SciCompR)<br>[Scientific Computation with R](https://ksbae.github.io/#book-SciCompR) | 김민규 · 임진아 · 배균섭<br>Minkyu Kim, Jina Lim and Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/200725088) · [Code](https://github.com/AMC-CPT/SciCompR) · [판본별 서점 · ISBN](https://ksbae.github.io/ko.html#editions-SciCompR) |
+| 2026 | [임상시험에서의 과학적 추론 with R](https://ksbae.github.io/ko.html#book-CTDA)<br>[Scientific Inference in Clinical Trials with R](https://ksbae.github.io/#book-CTDA) | 배균섭<br>Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/199841295) · [English](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html) · [Code](https://github.com/AMC-CPT/CTDA) · [판본별 서점 · ISBN](https://ksbae.github.io/ko.html#editions-CTDA) |
+| 2026 | [약동학 with R](https://ksbae.github.io/ko.html#book-PKwR)<br>[Pharmacokinetics with R](https://ksbae.github.io/#book-PKwR) | 배균섭<br>Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/199841302) · [English](https://www.lulu.com/shop/kyun-seop-bae/pharmacokinetics-with-r/paperback/product-84825q7.html) · [Code](https://github.com/AMC-CPT/PKwR) · [판본별 서점 · ISBN](https://ksbae.github.io/ko.html#editions-PKwR) |
+| 2026 | [계량약리학 with NONMEM and R](https://ksbae.github.io/ko.html#book-PMx)<br>[Pharmacometrics with NONMEM and R](https://ksbae.github.io/#book-PMx) | 배균섭<br>Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/199841288) · [English](https://www.lulu.com/shop/kyun-seop-bae/pharmacometrics-with-nonmem-and-r/paperback/product-e7v9ddm.html) · [Code](https://github.com/AMC-CPT/PMx) · [판본별 서점 · ISBN](https://ksbae.github.io/ko.html#editions-PMx) |
+| 2026 | [R을 이용한 다변량 자료분석](https://ksbae.github.io/ko.html#book-MDA)<br>[Multivariate Data Analysis Using R](https://ksbae.github.io/#book-MDA) | 박흥선 · 배균섭<br>Heungsun Park and Kyun-Seop Bae | [한국어](https://www.yes24.com/product/goods/195440759) |
+| 2023 | [R을 이용한 데이터 분석](https://ksbae.github.io/ko.html#book-DAwR)<br>[Data Analysis with R](https://ksbae.github.io/#book-DAwR) | 배균섭<br>Kyun-Seop Bae | [한국어](https://m.yes24.com/goods/detail/122851561) |
+| 2023 | [R을 이용한 실험계획과 분산분석](https://ksbae.github.io/ko.html#book-DOE)<br>[Design of Experiments and Analysis of Variance Using R](https://ksbae.github.io/#book-DOE) | 박흥선 · 배균섭<br>Heungsun Park and Kyun-Seop Bae | [한국어](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=320154654) |
 
 **Contributing translator · 공동 번역**
 
